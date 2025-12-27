@@ -1,0 +1,142 @@
+/* ---------- Global ---------- */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background: linear-gradient(
+    90deg,
+    hsla(154, 100%, 76%, 1) 0%,
+    hsla(234, 100%, 83%, 1) 50%,
+    hsla(288, 100%, 81%, 1) 100%
+  );
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Title ---------- */
+h1 {
+  text-align: center;
+  margin-top: 30px;
+  color: #333;
+}
+
+/* ---------- Players Section ---------- */
+#players {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+#players div {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#players input {
+  width: 140px;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+#players p {
+  margin: 0;
+  font-weight: bold;
+  color: #555;
+}
+
+/* ---------- Start Button ---------- */
+#start {
+  height: 40px;
+  align-self: center;
+  padding: 0 20px;
+  border-radius: 8px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#start:hover {
+  background: #4338ca;
+}
+
+/* ---------- Game Board ---------- */
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 110px);
+  grid-template-rows: repeat(3, 110px);
+  gap: 10px;
+  margin: 40px auto 20px;
+  width: max-content;
+
+  background: rgba(255, 255, 255, 0.35);
+  padding: 15px;
+  border-radius: 20px;
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+
+#board div {
+  width: 110px;
+  height: 110px;
+
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 14px;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #333;
+
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+#board div:hover {
+  background: rgba(255, 255, 255, 0.95);
+  transform: scale(1.05);
+}
+
+
+/* ---------- Message ---------- */
+#message {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ---------- Restart Button ---------- */
+#restart {
+  display: block;
+  margin: 25px auto;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#restart:hover {
+  background: #dc2626;
+}
